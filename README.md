@@ -1,5 +1,7 @@
 # Virox Drone
 
+> **Moved.** This mod now lives in [LC_MonsterFramework/monsters/ViroxDrone](https://github.com/9-7-8/LC_MonsterFramework/tree/main/monsters/ViroxDrone), with its history. New releases are tagged there (`Virox_Drone-v<version>`, first: [Virox_Drone-v0.1.10](https://github.com/9-7-8/LC_MonsterFramework/releases/tag/Virox_Drone-v0.1.10)). This repo is archived; its old releases stay for packs that still name them.
+
 A monster for Lethal Company, built on Monster Framework.
 
 Long before the Company hired people like you, it built its first workers. The Virox Drones were meant to gather scrap,
